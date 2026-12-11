@@ -1,1 +1,2 @@
-> If I'm a set of points, then I will give you my DIMENSION. If I'm a circle, Then I will give you my CIRCUMFERENCE.
+> If I'm a set of points, then I will give you my DIMENSION. If I'm a circle, Then I will give you my CIRCUMFERENCE. If I'm a sine wave, then you can sit on my TANGENTS. If I approach infinity, then you can be my LIMITATIONS.
+<img width="1920" height="1080" alt="Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied" src="https://github.com/user-attachments/assets/5ff3cf38-8b49-4d53-b4df-f686a576cdd3" />
